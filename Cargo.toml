@@ -1,0 +1,7 @@
+[workspace]
+resolver = "3"
+members = ["crates/common",
+    "crates/worker",
+    "crates/common", 
+    "crates/api-server"
+]

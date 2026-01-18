@@ -1,0 +1,15 @@
+# Rust build artifacts
+/target/
+
+# Cargo.lock (ignore for libraries, keep for binaries if needed)
+Cargo.lock
+
+# Rust formatter backup files
+*.rs.bk
+
+# IDE / editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
